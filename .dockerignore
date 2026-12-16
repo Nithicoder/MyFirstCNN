@@ -1,0 +1,6 @@
+cat <<"EOF" > .dockerignore
+venv/
+notebooks/
+__pycache__/
+.git/
+EOF
